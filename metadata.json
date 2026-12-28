@@ -1,0 +1,6 @@
+{
+  "name": "TissueNero",
+  "description": "Research and education demo for reviewing lymph node histopathology patches with structured visual observations and approximate regions of interest. Not for diagnosis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
